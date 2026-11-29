@@ -56,3 +56,19 @@
 - **Claims:** quote check, word-for-word check, and "dropped, not patched" are all in knowledge.md section 2. "Your notes, and only your notes" is site copy. The line about chatbots is general, not a first/only claim about a competitor.
 - **Screenshots:** `question-source.png` plays on "writes questions only from your notes", `plan-card.png` on "Every question quotes...", `quote-check-card.png` with the box on "Kept" on "checks that quote word for word", then with the box on "Dropped" on "If it isn't there". All match the voice and are legible at full size.
 - **Note (not blocking):** `#practicequestions` is not in the content plan's hashtag list. If you want to follow the list exactly, swap it for `#studyhacks`. The cost is that the keyword is then no longer one of the hashtags.
+
+## Round 2 (02 and 03 re-rendered, 2026-11-29)
+
+| # | video | verdict |
+|---|---|---|
+| 01 | reread-finals | PASS (unchanged; the sources still could not be opened) |
+| 02 | three-finals | PASS |
+| 03 | finals-group | PASS |
+| 04 | ten-days | PASS |
+| 05 | quote-check | PASS (unchanged) |
+
+- **02:** the `three_exams` shot (BIO / CHEM / HIST) now starts at 15.28, on "closer, bigger exams first". The Biology screenshot stays only on "Cramrade plans it that way". I checked frames at 14.5, 16 and 17.5 s. On the voice point: I accept the coordinator's reading. The app part of the line lists only "a final review the day before", and caption paragraph 2 matches it, so no re-voice is needed.
+- **03:** from 18.16, the step-4 crop has its box on "Classmates join by link, on any device", on "Friends join with a code or a link". The podium starts at 20.08, on "and the scores update live". I checked frames at 18.8, 19.9 and 20.6 s. The box sits on the right line.
+- **04:** `review_days(10)` in `engine/v2/notch_v2.py` returns days 0, 2, 4, 5, 6, 7, 8, 9. The step only becomes daily once 7 or fewer days are left, and a 2-day step from day 2 lands on day 4. So the empty block on day 3 is what that rule gives, and "then two more" is correct. Its docstring says it is the same rule as the app, but I have not seen the app code itself.
+- **"18+":** a re-scan of the new 02 and 03 renders with `engine/scan_text.py` found nothing.
+- **Still open:** the four source hosts are blocked. Open them and check the numbers in 01 and 04 before those post.
