@@ -320,7 +320,8 @@ def shot_recall(d, img, t, lt, s):
 def _timeline(d, t, lt, days=20, upto=99, show_gap=False, exam_at=None, title=None):
     """Days strip from today to exam; review days filled blue (Cramrade-style spacing)."""
     exam_at = days if exam_at is None else exam_at
-    cell, gap, x0, y0 = 11, 1, 9, 150
+    cell, gap = (11, 1) if days >= 20 else (20, 2)  # short countdowns get bigger cells
+    x0, y0 = 9, 150
     for i in range(days + 1):
         x = x0 + i * (cell + gap)
         rect(d, [x, y0, x + cell - 1, y0 + 22], LINE_DIM)
@@ -355,10 +356,10 @@ def review_days(exam_at):
     return out
 
 
-def _tl(upto=99, show_gap=False, title=None, pose='point'):
+def _tl(upto=99, show_gap=False, title=None, pose='point', days=20):
     def f(d, img, t, lt, s):
         n = upto if upto < 99 else min(99, 1 + int(lt / 0.18))
-        _timeline(d, t, lt, upto=n, show_gap=show_gap, title=title)
+        _timeline(d, t, lt, days=days, upto=n, show_gap=show_gap, title=title)
         draw_notch(img, pose, 135, 318, 4, t)
     return f
 
@@ -470,6 +471,64 @@ SETS.update({'reread': shot_reread, 'familiar': shot_familiar, 'bars_1': _bars(F
              'gaps_shrink': _tl(), 'move_date': shot_move_date, 'people': shot_people, 'fifth': shot_fifth,
              'group_read': shot_group_read, 'group_forget': shot_group_forget, 'quiz_each': shot_quiz_each,
              'misses': shot_misses, 'screen': shot_screen})
+
+
+# ---------------- sets added 2026-11-29 (W49: finals season) ----------------
+
+def shot_three_exams(d, img, t, lt, s):
+    """Three exams in one week as three countdown rows; the closest one lights up as 'first'."""
+    for i, (name, left) in enumerate((('BIO', 2), ('CHEM', 4), ('HIST', 6))):
+        y = 132 + i * 44
+        label(d, (12, y + 10), name, 10, LINE_HI, 'lm')
+        for k in range(7):
+            x = 62 + k * 28
+            if k == left:
+                d.rectangle([x, y, x + 22, y + 20], fill=AMBER)
+            elif k < left:
+                lit = i == 0 and lt > 0.8
+                d.rectangle([x, y, x + 22, y + 20], fill=BLUE if lit else None, outline=LINE_DIM)
+        if i == 0 and lt > 0.8:
+            label(d, (62 + left * 28 + 30, y + 10), '1ST', 10, BLUE, 'lm')
+    draw_notch(img, 'think', 135, 318, 4, t)
+
+
+def shot_mock_day(d, img, t, lt, s):
+    """The last days before an exam: mock test two days out, review the day before, then exam day."""
+    days = (('MOCK', BLUE), ('REVIEW', None), ('EXAM', AMBER))
+    for i, (txt, col) in enumerate(days):
+        if lt < 0.2 + i * 0.45:
+            break
+        x = 24 + i * 78
+        d.rectangle([x, 150, x + 64, 214], fill=col, outline=col or BLUE, width=3)
+        label(d, (x + 32, 228), txt, 10, AMBER if txt == 'EXAM' else LINE_HI)
+        label(d, (x + 32, 136), ('-2 DAYS', '-1 DAY', 'DAY')[i], 8, LINE)
+    draw_notch(img, 'point', 135, 318, 4, t)
+
+
+def shot_chatbot(d, img, t, lt, s):
+    """Your notes on the left, a chatbot's quiz on the right: one question isn't in your notes."""
+    rect(d, [14, 138, 110, 254], LINE_HI)
+    label(d, (62, 128), 'NOTES', 9)
+    for r in range(6):
+        d.line([24, 154 + r * 16, 100 - (r % 3) * 12, 154 + r * 16], fill=LINE, width=2)
+    rect(d, [140, 138, 256, 254], LINE_HI)
+    label(d, (198, 128), 'CHATBOT', 9)
+    for r in range(4):
+        if lt < 0.2 + r * 0.25 and not s.get('static'):
+            break
+        y = 154 + r * 24
+        d.line([150, y, 228, y], fill=LINE, width=2)
+        if r == 3:
+            d.line([234, y - 6, 246, y + 6], fill=(239, 68, 68), width=2)
+            d.line([246, y - 6, 234, y + 6], fill=(239, 68, 68), width=2)
+        else:
+            d.line([234, y, 238, y + 4, 246, y - 5], fill=GOOD, width=2)
+    draw_notch(img, 'think', 135, 318, 3, t)
+
+
+SETS.update({'days_10': _tl(1, pose='think', days=10), 'gap_2_10': _tl(2, show_gap=True, days=10),
+             'gaps_10': _tl(days=10), 'three_exams': shot_three_exams, 'mock_day': shot_mock_day,
+             'chatbot': shot_chatbot})
 
 
 # ---------------- real app screenshots on top of the pixel frame ----------------

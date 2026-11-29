@@ -1,0 +1,144 @@
+{
+ "week": "2026-W49",
+ "series": "Notch explains (finals season)",
+ "items": [
+  {
+   "date": "2026-11-30",
+   "time": "19:00",
+   "times": {
+    "tiktok": "21:00",
+    "instagram": "18:00",
+    "youtube": "17:00"
+   },
+   "kind": "fact",
+   "video": "videos/2026-W49/01-reread-finals.mp4",
+   "script": "samples/2026-W49/01-reread-finals.json",
+   "keyword": "active recall",
+   "hook": "Finals week, and you're about to re-read everything. That's the slow way.",
+   "caption": "Finals week, and the plan is to re-read everything? In a 2006 study by Roediger and Karpicke, students who re-read a passage remembered 40% of it a week later. Students who tested themselves instead remembered 61%. That's active recall: close the notes and answer from memory.\n\nCramrade writes active recall questions from your own notes, and each one shows the line it came from. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "hashtags": [
+    "#activerecall",
+    "#studytips",
+    "#examprep",
+    "#college"
+   ],
+   "tiktok_title": "Finals week? Try active recall before you re-read anything",
+   "youtube_title": "Finals week: re-reading vs active recall (40% vs 61%) #Shorts",
+   "sources": [
+    "https://source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying-research-shows/",
+    "https://www.psychologicalscience.org/observer/test-enhanced-learning"
+   ],
+   "status": "review",
+   "music": "samples/2026-W49/01-reread-finals-music.mp3"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "19:00",
+   "times": {
+    "tiktok": "21:00",
+    "instagram": "18:00",
+    "youtube": "17:00"
+   },
+   "kind": "tips",
+   "video": "videos/2026-W49/02-three-finals.mp4",
+   "script": "samples/2026-W49/02-three-finals.json",
+   "keyword": "exam prep",
+   "hook": "Three finals in one week? The order you study them in matters.",
+   "caption": "Three finals in one week? The order you study them in matters. Start with the exam that's closest and counts the most. Take a mock test two days before each exam, and spend the day before reviewing only what you missed. That's exam prep in the right order.\n\nCramrade plans your exam prep from your exam dates: closer and higher-stakes exams first, a mock test two days before, and a final review the day before. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "hashtags": [
+    "#examprep",
+    "#studytips",
+    "#studyhacks",
+    "#college"
+   ],
+   "tiktok_title": "3 finals in 1 week? Exam prep in the right order",
+   "youtube_title": "3 finals in one week? The exam prep order to follow #Shorts",
+   "sources": [],
+   "status": "review",
+   "music": "samples/2026-W49/02-three-finals-music.mp3"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "19:00",
+   "times": {
+    "tiktok": "21:00",
+    "instagram": "18:00",
+    "youtube": "17:00"
+   },
+   "kind": "feature",
+   "video": "videos/2026-W49/03-finals-group.mp4",
+   "script": "samples/2026-W49/03-finals-group.json",
+   "keyword": "study group",
+   "hook": "Finals study group tonight? Don't spend it reading slides at each other.",
+   "caption": "Finals study group tonight? Skip reading the slides at each other. Everyone nods, and nobody can say it back. Quiz each other out loud instead, against the clock, and turn the questions you miss into tomorrow's study list. That's a study group that actually tests you.\n\nOn Cramrade, one person hosts a live quiz from the group's own notes. Friends join with a code or a link, and the scores update live. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "hashtags": [
+    "#studygroup",
+    "#studytips",
+    "#examprep",
+    "#college"
+   ],
+   "tiktok_title": "Finals study group? Stop nodding, start answering",
+   "youtube_title": "Make your finals study group quiz each other #Shorts",
+   "sources": [],
+   "status": "review",
+   "music": "samples/2026-W49/03-finals-group-music.mp3"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "19:00",
+   "times": {
+    "tiktok": "21:00",
+    "instagram": "18:00",
+    "youtube": "16:00"
+   },
+   "kind": "fact",
+   "video": "videos/2026-W49/04-ten-days.mp4",
+   "script": "samples/2026-W49/04-ten-days.json",
+   "keyword": "spaced repetition",
+   "hook": "Exam in 10 days? Don't review every day yet.",
+   "caption": "Exam in 10 days? Don't review every day yet. Cepeda and colleagues (2008) tested more than 1,350 people, and the best gap between reviews was a fraction of the time left before the test. That's spaced repetition with a deadline.\n\nCramrade spaces your reviews at about a fifth of the days left. With 10 days to go: today, again in two days, then two more, and every day in the final week. Spaced repetition, built from your exam date. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "hashtags": [
+    "#spacedrepetition",
+    "#studytips",
+    "#examprep",
+    "#college"
+   ],
+   "tiktok_title": "Exam in 10 days? Spaced repetition, day by day",
+   "youtube_title": "Exam in 10 days? When to review with spaced repetition #Shorts",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+    "https://www.evullab.org/pdf/CepedaVulRohrerWixtedPashler-PS-2008.pdf"
+   ],
+   "status": "review",
+   "music": "samples/2026-W49/04-ten-days-music.mp3",
+   "slot_test": "youtube 16:00 vs 17:00"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "19:00",
+   "times": {
+    "tiktok": "21:00",
+    "instagram": "18:00",
+    "youtube": "17:00"
+   },
+   "kind": "feature",
+   "video": "videos/2026-W49/05-quote-check.mp4",
+   "script": "samples/2026-W49/05-quote-check.json",
+   "keyword": "practice questions",
+   "hook": "Asking a chatbot to quiz you before a final? It can ask about things that were never in your notes.",
+   "caption": "Asking a chatbot to quiz you before a final? It can ask about things that were never in your notes, and then you study the wrong thing. Good practice questions come from your own notes.\n\nCramrade writes practice questions only from your notes. Every question quotes the exact lines it came from, the app checks that quote word for word, and if it isn't there, the question is dropped, not patched. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "hashtags": [
+    "#practicequestions",
+    "#activerecall",
+    "#studytips",
+    "#examprep"
+   ],
+   "tiktok_title": "Chatbot quiz? Make sure the practice questions come from your notes",
+   "youtube_title": "Practice questions from your own notes, checked word for word #Shorts",
+   "sources": [],
+   "status": "review",
+   "music": "samples/2026-W49/05-quote-check-music.mp3"
+  }
+ ],
+ "note": "Scout could not open any source page (hosts blocked in the cloud session), so no new study numbers this week: the two fact videos reuse the W44-verified studies with new hooks; the others are number-free tips/feature videos. TikTok 21:00 (finals season)."
+}
