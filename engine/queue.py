@@ -48,7 +48,7 @@ def problems(q):
         if it.get('date') in seen:
             out.append(f'{w}: two items on one date')
         seen.add(it.get('date'))
-        if it.get('video') and not os.path.exists(os.path.join(ROOT, it['video'])):
+        if it.get('video') and it.get('status') != 'archived' and not os.path.exists(os.path.join(ROOT, it['video'])):
             out.append(f'{w}: video file {it["video"]} is not in the repo')
         tags = it.get('hashtags', [])
         if not 3 <= len(tags) <= 5 or any(not t.startswith('#') for t in tags):
