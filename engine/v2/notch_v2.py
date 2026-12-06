@@ -531,6 +531,81 @@ SETS.update({'days_10': _tl(1, pose='think', days=10), 'gap_2_10': _tl(2, show_g
              'chatbot': shot_chatbot})
 
 
+# ---------------- sets added 2026-12-06 (W50) ----------------
+
+def shot_blurt(d, img, t, lt, s):
+    """Blank page; lines get scribbled from memory, fast (the 'blurt')."""
+    rect(d, [40, 140, 175, 300], LINE_HI, 2)
+    label(d, (107, 130), 'FROM MEMORY', 9)
+    n = 7 if s.get('static') else min(7, int(lt / 0.25))
+    for r in range(n):
+        d.line([52, 158 + r * 19, 160 - (r * 37) % 50, 158 + r * 19], fill=LINE, width=2)
+    draw_notch(img, 'study', 215, 318, 4, t)
+
+
+def shot_blurt_check(d, img, t, lt, s):
+    """The page next to the notes: missing lines get blue marks (the study list)."""
+    for x, title in ((22, 'MEMORY'), (146, 'NOTES')):
+        rect(d, [x, 100, x + 102, 260], LINE_HI, 2)
+        label(d, (x + 51, 90), title, 9)
+    for r in range(7):
+        y = 116 + r * 20
+        d.line([156, y, 236 - (r * 23) % 30, y], fill=LINE, width=2)
+        miss = r in (2, 5)
+        if not miss:
+            d.line([32, y, 112 - (r * 23) % 30, y], fill=LINE, width=2)
+        elif lt > 0.6:
+            d.rectangle([150, y - 6, 242, y + 6], outline=BLUE, width=2)
+    draw_notch(img, 'point', 135, 318, 3, t)
+
+
+def shot_even_plan(d, img, t, lt, s):
+    """A plan made forwards: the same gap every time, nothing near the exam; the exam block jumps earlier."""
+    cell, gap, x0, y0 = 11, 1, 9, 150
+    exam_at = 20 if lt < 0.5 else 14
+    for i in range(21):
+        rect(d, [x0 + i * 12, y0, x0 + i * 12 + cell - 1, y0 + 22], LINE_DIM)
+    for i in range(0, 21, 4):
+        if i != exam_at:
+            d.rectangle([x0 + i * 12 + 1, y0 + 1, x0 + i * 12 + cell - 2, y0 + 21], fill=BLUE)
+    xe = x0 + exam_at * 12
+    d.rectangle([xe + 1, y0 + 1, xe + cell - 2, y0 + 21], fill=AMBER)
+    label(d, (xe + cell, y0 - 12), 'EXAM', 8, AMBER, 'rm')
+    label(d, (135, 96), 'PLANNED FORWARDS', 12)
+    draw_notch(img, 'sad', 135, 318, 4, t)
+
+
+def _topic_rows(mixed):
+    def f(d, img, t, lt, s):
+        seq = 'ABCBACCAB' if mixed else 'AAABBBCCC'
+        label(d, (135, 110), 'MIXED' if mixed else 'ONE AT A TIME', 13, BLUE if mixed else LINE_HI)
+        for i, c in enumerate(seq):
+            if lt < i * 0.12 and not s.get('static'):
+                break
+            x = 18 + i * 26
+            d.rectangle([x, 150, x + 20, 174], fill=BLUE if c == 'A' else None, outline=BLUE if c != 'C' else LINE_HI, width=2)
+            label(d, (x + 10, 162), c, 10, LINE_HI if c != 'A' else (14, 17, 36))
+        draw_notch(img, 'cheer' if mixed else 'think', 135, 318, 4, t)
+    return f
+
+
+def shot_notes_go(d, img, t, lt, s):
+    """A note page with a question mark over where it goes."""
+    rect(d, [30, 90, 110, 200], LINE_HI, 2)
+    for r in range(5):
+        d.line([40, 108 + r * 18, 100 - (r % 2) * 20, 108 + r * 18], fill=LINE, width=2)
+    k = ease(min(1.0, lt / 0.8))
+    d.line([120, 145, 120 + int(60 * k), 145], fill=LINE_HI, width=2)
+    if k >= 1:
+        d.polygon([(180, 139), (180, 151), (188, 145)], fill=LINE_HI)
+    label(d, (220, 145), '?', 44, BLUE)
+    draw_notch(img, 'think', 135, 318, 4, t)
+
+
+SETS.update({'blurt': shot_blurt, 'blurt_check': shot_blurt_check, 'even_plan': shot_even_plan,
+             'blocked': _topic_rows(False), 'mixed': _topic_rows(True), 'notes_go': shot_notes_go})
+
+
 # ---------------- real app screenshots on top of the pixel frame ----------------
 _screens = {}
 
