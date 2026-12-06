@@ -1,0 +1,188 @@
+{
+ "voice": "02-date-moved-voice.mp3",
+ "words": "02-date-moved-words.json",
+ "end_t": 25.6,
+ "hook": {
+  "text": "FINAL MOVED?\nPLAN IS WRONG",
+  "amber": [
+   "MOVED"
+  ],
+  "mark": [
+   254,
+   161,
+   16
+  ],
+  "until": 2.1
+ },
+ "emphasis": {
+  "final": "amber",
+  "exam": "amber",
+  "moved": "blue",
+  "wrong": "blue",
+  "backwards": "blue",
+  "closer": "blue",
+  "daily": "blue",
+  "date": "blue",
+  "moves": "blue"
+ },
+ "shots": [
+  {
+   "t": 0,
+   "set": "days_20",
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "c": [
+     135,
+     200
+    ]
+   }
+  },
+  {
+   "t": 2.16,
+   "set": "even_plan",
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "c": [
+     135,
+     200
+    ]
+   }
+  },
+  {
+   "t": 4.64,
+   "set": "even_plan",
+   "cam": {
+    "z": [
+     1.0,
+     1.2
+    ],
+    "c": [
+     135,
+     160
+    ]
+   }
+  },
+  {
+   "t": 7.04,
+   "set": "gap_4",
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "c": [
+     135,
+     200
+    ]
+   }
+  },
+  {
+   "t": 9.28,
+   "set": "gaps_shrink",
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "c": [
+     135,
+     200
+    ]
+   }
+  },
+  {
+   "t": 12.48,
+   "set": "gaps_shrink",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "c": [
+     180,
+     200
+    ]
+   }
+  },
+  {
+   "t": 14.4,
+   "set": "screen",
+   "cam": {
+    "z": [
+     1,
+     1
+    ],
+    "c": [
+     135,
+     200
+    ]
+   },
+   "screen": {
+    "file": "home/date-not-streak.png",
+    "hl": [
+     28,
+     32,
+     300,
+     85
+    ]
+   }
+  },
+  {
+   "t": 16.96,
+   "set": "screen",
+   "cam": {
+    "z": [
+     1,
+     1
+    ],
+    "c": [
+     135,
+     200
+    ]
+   },
+   "screen": {
+    "file": "home/date-not-streak.png",
+    "hl": [
+     28,
+     240,
+     420,
+     264
+    ]
+   }
+  },
+  {
+   "t": 19.92,
+   "set": "move_date",
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "c": [
+     135,
+     200
+    ]
+   }
+  },
+  {
+   "t": 22.64,
+   "set": "end",
+   "cam": {
+    "z": [
+     1,
+     1
+    ],
+    "c": [
+     135,
+     240
+    ]
+   }
+  }
+ ]
+}

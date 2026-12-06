@@ -1,0 +1,141 @@
+{
+ "week": "2026-W50",
+ "series": "Notch explains (finals week)",
+ "items": [
+  {
+   "date": "2026-12-07",
+   "time": "19:00",
+   "times": {
+    "tiktok": "21:00",
+    "instagram": "18:00",
+    "youtube": "17:00"
+   },
+   "kind": "trend",
+   "video": "videos/2026-W50/01-blurting.mp4",
+   "script": "samples/2026-W50/01-blurting.json",
+   "keyword": "blurting method",
+   "hook": "Everyone's blurting before finals. Most people skip the step that makes it work.",
+   "caption": "Everyone's blurting before finals, and most people skip the step that makes the blurting method work. Close your notes and write down everything you remember about one topic. Then open your notes and mark what you missed. Those gaps are your study list.\n\nCramrade writes questions from your own notes, and each one shows the line it came from, so the checking step after the blurting method is quick. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "hashtags": [
+    "#blurtingmethod",
+    "#activerecall",
+    "#studytips",
+    "#finals"
+   ],
+   "tiktok_title": "Blurting method before finals? Don't skip the last step",
+   "youtube_title": "The blurting method: the step most people skip #Shorts",
+   "sources": [
+    "https://www.hercampus.com/life/tiktok-study-tips-finals/",
+    "https://www.savemyexams.com/insights/tiktok/teachers-react-to-study-trends/"
+   ],
+   "status": "review",
+   "music": "samples/2026-W50/01-blurting-music.mp3"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "19:00",
+   "times": {
+    "tiktok": "21:00",
+    "instagram": "18:00",
+    "youtube": "17:00"
+   },
+   "kind": "feature",
+   "video": "videos/2026-W50/02-date-moved.mp4",
+   "script": "samples/2026-W50/02-date-moved.json",
+   "keyword": "study schedule",
+   "hook": "Your final just got moved. Now your whole study schedule is wrong.",
+   "caption": "Your final just got moved, and now your whole study schedule is wrong. Plan backwards from the exam instead: reviews spread out early, closer together near the day, and daily in the final week.\n\nCramrade builds your study schedule from your exam date. Change the date, and the whole plan moves with it. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "hashtags": [
+    "#studyschedule",
+    "#examprep",
+    "#studytips",
+    "#college"
+   ],
+   "tiktok_title": "Final moved? Your study schedule should move too",
+   "youtube_title": "Exam date moved? Fix your study schedule in one step #Shorts",
+   "sources": [],
+   "status": "review",
+   "music": "samples/2026-W50/02-date-moved-music.mp3"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "19:00",
+   "times": {
+    "tiktok": "21:00",
+    "instagram": "19:00",
+    "youtube": "17:00"
+   },
+   "kind": "feature",
+   "video": "videos/2026-W50/03-group-answer.mp4",
+   "script": "samples/2026-W50/03-group-answer.json",
+   "keyword": "study group",
+   "hook": "Study group tonight? The person who answers out loud is the one who remembers.",
+   "caption": "Study group tonight? The person who answers out loud is the one who remembers. So don't take turns reading slides. Take turns asking, and everyone answers before anyone checks the notes. That's a study group that tests you.\n\nOn Cramrade, one person hosts a live quiz in the browser. Friends join with a link, and the questions come from the group's own notes. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "hashtags": [
+    "#studygroup",
+    "#activerecall",
+    "#studytips",
+    "#examprep"
+   ],
+   "tiktok_title": "Study group tonight? Less reading, more answering",
+   "youtube_title": "Make your study group answer out loud, not read slides #Shorts",
+   "sources": [],
+   "status": "review",
+   "music": "samples/2026-W50/03-group-answer-music.mp3",
+   "slot_test": "instagram 19:00 vs 18:00"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "19:00",
+   "times": {
+    "tiktok": "21:00",
+    "instagram": "18:00",
+    "youtube": "17:00"
+   },
+   "kind": "tips",
+   "video": "videos/2026-W50/04-mix-topics.mp4",
+   "script": "samples/2026-W50/04-mix-topics.json",
+   "keyword": "interleaving",
+   "hook": "Studying one chapter at a time feels smooth. That feeling is a trap.",
+   "caption": "Studying one chapter at a time feels smooth, and that feeling is a trap. On the exam, questions come mixed, and you have to pick the method for each one. Interleaving means practising that way: shuffle two or three topics into one session. It feels harder. That's the point. Interleaving trains the choosing.\n\nCramrade sessions are five to seven questions from up to three topics. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "hashtags": [
+    "#interleaving",
+    "#studytips",
+    "#studyhacks",
+    "#examprep"
+   ],
+   "tiktok_title": "One chapter at a time? Try interleaving instead",
+   "youtube_title": "Interleaving: why mixing topics beats one chapter at a time #Shorts",
+   "sources": [],
+   "status": "review",
+   "music": "samples/2026-W50/04-mix-topics-music.mp3"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "19:00",
+   "times": {
+    "tiktok": "21:00",
+    "instagram": "18:00",
+    "youtube": "17:00"
+   },
+   "kind": "feature",
+   "video": "videos/2026-W50/05-notes-where.mp4",
+   "script": "samples/2026-W50/05-notes-where.json",
+   "keyword": "study app",
+   "hook": "Finals week, and you're uploading notes to a study app. Do you know where they go?",
+   "caption": "Finals week, and you're uploading notes to a study app. Do you know where they go? Before you upload to any study app, look for three answers: what's stored, who reads it, and what gets deleted.\n\nCramrade says it plainly: your note text goes to its server and the AI that writes your questions, your files are deleted once their text is read, and it never looks through your device or reads your calendar. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "hashtags": [
+    "#studyapp",
+    "#studytips",
+    "#college",
+    "#finals"
+   ],
+   "tiktok_title": "Your study app: where do your notes go?",
+   "youtube_title": "Where does your study app send your notes? #Shorts",
+   "sources": [],
+   "status": "review",
+   "music": "samples/2026-W50/05-notes-where-music.mp3"
+  }
+ ],
+ "note": "Scout could not open any source page again (proxy 403 / host not allowed), so no study numbers this week: all five are number-free tips/feature/trend videos. 01 cites the blurting trend pages (not opened). TikTok 21:00 (finals season). Slot test on 03: Instagram 19:00 vs 18:00."
+}
