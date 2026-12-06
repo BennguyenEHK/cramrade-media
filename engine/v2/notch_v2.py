@@ -430,7 +430,7 @@ def shot_group_forget(d, img, t, lt, s):
 def shot_quiz_each(d, img, t, lt, s):
     """Classmates firing questions at each other against a ticking clock."""
     floor(d)
-    prop_clock(d, 135, 80, lt, spin=True)
+    prop_clock(d, 135, s.get('clock_y', 80), lt, spin=True)
     for x, ph in ((50, 0.0), (220, 0.5)):
         if int((t + ph) * 2) % 2 == 0:
             label(d, (x, 190), '?', 28, BLUE)
@@ -578,27 +578,27 @@ def shot_even_plan(d, img, t, lt, s):
 def _topic_rows(mixed):
     def f(d, img, t, lt, s):
         seq = 'ABCBACCAB' if mixed else 'AAABBBCCC'
-        label(d, (135, 110), 'MIXED' if mixed else 'ONE AT A TIME', 13, BLUE if mixed else LINE_HI)
+        label(d, (135, 150), 'MIXED' if mixed else 'ONE AT A TIME', 13, BLUE if mixed else LINE_HI)
         for i, c in enumerate(seq):
             if lt < i * 0.12 and not s.get('static'):
                 break
             x = 18 + i * 26
-            d.rectangle([x, 150, x + 20, 174], fill=BLUE if c == 'A' else None, outline=BLUE if c != 'C' else LINE_HI, width=2)
-            label(d, (x + 10, 162), c, 10, LINE_HI if c != 'A' else (14, 17, 36))
+            d.rectangle([x, 175, x + 20, 199], fill=BLUE if c == 'A' else None, outline=BLUE if c != 'C' else LINE_HI, width=2)
+            label(d, (x + 10, 187), c, 10, LINE_HI if c != 'A' else (14, 17, 36))
         draw_notch(img, 'cheer' if mixed else 'think', 135, 318, 4, t)
     return f
 
 
 def shot_notes_go(d, img, t, lt, s):
     """A note page with a question mark over where it goes."""
-    rect(d, [30, 90, 110, 200], LINE_HI, 2)
+    rect(d, [30, 130, 110, 240], LINE_HI, 2)
     for r in range(5):
-        d.line([40, 108 + r * 18, 100 - (r % 2) * 20, 108 + r * 18], fill=LINE, width=2)
+        d.line([40, 148 + r * 18, 100 - (r % 2) * 20, 148 + r * 18], fill=LINE, width=2)
     k = ease(min(1.0, lt / 0.8))
-    d.line([120, 145, 120 + int(60 * k), 145], fill=LINE_HI, width=2)
+    d.line([120, 185, 120 + int(60 * k), 185], fill=LINE_HI, width=2)
     if k >= 1:
-        d.polygon([(180, 139), (180, 151), (188, 145)], fill=LINE_HI)
-    label(d, (220, 145), '?', 44, BLUE)
+        d.polygon([(180, 179), (180, 191), (188, 185)], fill=LINE_HI)
+    label(d, (220, 185), '?', 44, BLUE)
     draw_notch(img, 'think', 135, 318, 4, t)
 
 
