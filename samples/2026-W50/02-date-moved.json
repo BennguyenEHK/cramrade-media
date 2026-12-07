@@ -28,7 +28,7 @@
  "shots": [
   {
    "t": 0,
-   "set": "days_20",
+   "set": "gaps_shrink",
    "cam": {
     "z": [
      1.0,

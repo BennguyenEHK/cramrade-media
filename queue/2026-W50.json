@@ -15,7 +15,7 @@
    "script": "samples/2026-W50/01-blurting.json",
    "keyword": "blurting method",
    "hook": "Everyone's blurting before finals. Most people skip the step that makes it work.",
-   "caption": "Everyone's blurting before finals, and most people skip the step that makes the blurting method work. Close your notes and write down everything you remember about one topic. Then open your notes and mark what you missed. Those gaps are your study list.\n\nCramrade writes questions from your own notes, and each one shows the line it came from, so the checking step after the blurting method is quick. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "caption": "Everyone's blurting before finals, and most people skip the step that makes the blurting method work. Close your notes and write down everything you remember about one topic. Then open your notes and mark what you missed. Those gaps are your study list.\n\nCramrade writes questions from your own notes, and each one shows the line it came from, so you can check every answer against your notes. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
    "hashtags": [
     "#blurtingmethod",
     "#activerecall",
@@ -123,7 +123,7 @@
    "script": "samples/2026-W50/05-notes-where.json",
    "keyword": "study app",
    "hook": "Finals week, and you're uploading notes to a study app. Do you know where they go?",
-   "caption": "Finals week, and you're uploading notes to a study app. Do you know where they go? Before you upload to any study app, look for three answers: what's stored, who reads it, and what gets deleted.\n\nCramrade says it plainly: your note text goes to its server and the AI that writes your questions, your files are deleted once their text is read, and it never looks through your device or reads your calendar. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
+   "caption": "Finals week, and you're uploading notes to a study app. Do you know where they go? Before you upload to any study app, ask where your notes go.\n\nCramrade says it plainly: your note text goes to its server and the AI that writes your questions, your files are deleted once their text is read, and it never looks through your device or reads your calendar. Cramrade is invite-only right now. Comment PLAN and I'll send you the waitlist link.",
    "hashtags": [
     "#studyapp",
     "#studytips",
