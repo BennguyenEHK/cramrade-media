@@ -44,3 +44,21 @@ Optional: "The person who answers out loud is the one who remembers" is said as 
 
 The privacy wording is accurate (note text goes to the server and the AI, files are deleted, it never scans your device or reads your calendar). It does not say "nothing leaves your device". The crops change on the matching words (7.92, 11.96, 14.68, 16.37), and full-size frames are readable.
 Optional: the caption's "three answers" checklist is not in the video. It adds to the video but does not contradict it.
+
+## Round 2 (2026-12-07)
+
+I checked the JSON and queue edits, then re-checked full-size frames of the re-rendered videos.
+
+| # | Verdict |
+|---|---|
+| 01 blurting | PASS |
+| 02 date-moved | PASS |
+| 05 notes-where (caption) | PASS |
+
+- **01:** the highlight now sits only around "From your notes, line 14" (frame at 19.9 s) and clears "the mitochondria.".
+  The hook arrow points at the top-right of the page and no longer covers "FROM MEMORY".
+  The new caption line matches the video, and "blurting method" still appears twice.
+- **02:** frames at 0 s and 1.5 s are clean, with no ghost text behind "PLAN IS WRONG".
+  The amber ring is on the exam block, and the sessions filling in under the hook still match "your final just got moved".
+  Optional, and also in round 1: the ring touches the right edge, so its outer stroke is slightly clipped. `"mark": [254, 161, 16]` -> `[252, 161, 14]` would fix it. This does not block.
+- **05 caption:** "Before you upload to any study app, ask where your notes go." now matches the video's closing line, and the keyword "study app" still appears twice. I did not re-render 05 because only the caption changed.
