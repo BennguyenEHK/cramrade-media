@@ -2,6 +2,10 @@
 
 Short faceless videos with Notch for Cramrade (https://cramrade.app), made by a scheduled Claude run, reviewed by Minh by email, then posted by a second scheduled run.
 
+## Architecture
+
+<img src="assets/architecture.svg" alt="cramrade-media pipeline: a weekly scheduled Claude run researches, scripts, voices, scores, renders and checks videos into a queue, Minh approves by email, and a daily run posts approved videos through Buffer to TikTok, Instagram and YouTube" width="100%"/>
+
 | path | what |
 |---|---|
 | `RUNBOOK.md` | the weekly run (Sunday): research, write, voice, music, render, review, queue up to 7 videos, email Minh for approval |
